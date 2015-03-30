@@ -2,7 +2,11 @@ Wearing the right type of motorcycle gear during riding motorcycle is important 
 
 There is variety of safety products available under different labels, brands and quality which one may chose to purchase from different stores or even order online from any motorcycle accessories shop. There are many products however it is the right type and quality of pants which is important as this is something which makes you feel comfortable while riding a long distance. Especially riding a motorcycle one has to brace all weathers be it sun, winters or rain and thus it should be a product which can protect you from all the weathers as well as offers you comfort in the longer run. So, one may choose waterproof motorcycle pants which are a perfect pair of clothing for a rider. 
 
+![](http://www.mototude.com/v/vspfiles/templates/MT1212/lib/slideshow/images/banner_5.jpg)
+
 There are many different types of waterproof motorcycle pants available in the market and online. Many branded pants come on variety of designs as well as one can choose between textile pants, GTX pants, Hurricane Pant, Marathon Pant, H2o Jeans, Dominator GTX Pants and much more. All these pants are of high quality and come at different prices as per their durability and brands. One may also find race pants, touring pants, adventure pants, women's pants, over pants and may other similar products for riders.
+
+![](http://cdn3.volusion.com/tdmgd.qjqga/v/vspfiles/photos/FJL050-1.jpg?1423750610)
 
 Another important product for every rider is his/her riding boots as this  is something through which they change gears as well as apply breaks and lets them keep the motorcycle in control. It is neither advisable nor possible for riders to use just normal shoes while riding a bike as they are just not meant for the purpose. Motorcycle sport riding boots are essential for every rider and this is the reason every rider will have their own pair and while riding they ensure that they are wearing them. While riding there is a lot of potential fear of any object to hit your feet and it is your boots which protect you. Imagine articles like rocks, metal objects, wood or any other item can come off the road and hit you and imagine if you are wearing normal shoes or sandals what would be the impact. [womens motorcycle riding jeans](http://www.mototude.com/Womens-Motorcycle-Riding-Jeans-s/1968.htm)
  
